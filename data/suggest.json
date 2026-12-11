@@ -1,5 +1,5 @@
 {
- "updated": "2026年12月10日",
+ "updated": "2026年12月11日",
  "source": "Amazon.co.jp Kindleストア サジェスト",
  "requests": {
   "ok": 36,
@@ -89,7 +89,7 @@
    "kw": "てらふぉーまーズ",
    "pos": 1,
    "from": "て",
-   "prev": null
+   "prev": 12
   },
   {
    "rank": 13,
@@ -124,14 +124,14 @@
    "kw": "信長のシェフ",
    "pos": 1,
    "from": "の",
-   "prev": null
+   "prev": 17
   },
   {
    "rank": 18,
    "kw": "ハンターハンター",
    "pos": 1,
    "from": "は",
-   "prev": null
+   "prev": 18
   },
   {
    "rank": 19,
@@ -334,7 +334,7 @@
    "kw": "qed",
    "pos": 1,
    "from": "q",
-   "prev": null
+   "prev": 47
   },
   {
    "rank": 48,
@@ -478,7 +478,7 @@
    "seeds": [
     "発達障害 AI"
    ],
-   "prev": null
+   "prev": 12
   },
   {
    "rank": 13,
@@ -528,7 +528,7 @@
    "seeds": [
     "発達障害 女性"
    ],
-   "prev": null
+   "prev": 17
   },
   {
    "rank": 18,
@@ -538,7 +538,7 @@
    "seeds": [
     "更年期 漢方"
    ],
-   "prev": null
+   "prev": 18
   },
   {
    "rank": 19,
@@ -558,7 +558,7 @@
    "seeds": [
     "発達障害 グレーゾーン"
    ],
-   "prev": null
+   "prev": 20
   },
   {
    "rank": 21,
@@ -568,7 +568,7 @@
    "seeds": [
     "老後 一人"
    ],
-   "prev": null
+   "prev": 21
   },
   {
    "rank": 22,
@@ -578,7 +578,7 @@
    "seeds": [
     "発達障害 仕事"
    ],
-   "prev": null
+   "prev": 22
   },
   {
    "rank": 23,
@@ -588,7 +588,7 @@
    "seeds": [
     "睡眠改善"
    ],
-   "prev": null
+   "prev": 23
   },
   {
    "rank": 24,
@@ -608,7 +608,7 @@
    "seeds": [
     "副業 AI"
    ],
-   "prev": null
+   "prev": 25
   },
   {
    "rank": 26,
@@ -618,7 +618,7 @@
    "seeds": [
     "子育て 本"
    ],
-   "prev": null
+   "prev": 26
   },
   {
    "rank": 27,
@@ -628,7 +628,7 @@
    "seeds": [
     "自律神経 整える"
    ],
-   "prev": null
+   "prev": 27
   },
   {
    "rank": 28,
@@ -638,7 +638,7 @@
    "seeds": [
     "投資 初心者 本"
    ],
-   "prev": null
+   "prev": 28
   },
   {
    "rank": 29,
@@ -648,7 +648,7 @@
    "seeds": [
     "習慣 本"
    ],
-   "prev": null
+   "prev": 29
   },
   {
    "rank": 30,
@@ -658,7 +658,7 @@
    "seeds": [
     "腸活 本"
    ],
-   "prev": null
+   "prev": 30
   },
   {
    "rank": 31,
@@ -668,7 +668,7 @@
    "seeds": [
     "更年期 対策"
    ],
-   "prev": null
+   "prev": 31
   },
   {
    "rank": 32,
@@ -698,7 +698,7 @@
    "seeds": [
     "億り人"
    ],
-   "prev": null
+   "prev": 34
   },
   {
    "rank": 35,
@@ -758,7 +758,7 @@
    "seeds": [
     "ペット"
    ],
-   "prev": null
+   "prev": 40
   },
   {
    "rank": 41,
@@ -818,7 +818,7 @@
    "seeds": [
     "ペット"
    ],
-   "prev": null
+   "prev": 46
   },
   {
    "rank": 47,
@@ -848,7 +848,7 @@
    "seeds": [
     "FIRE"
    ],
-   "prev": null
+   "prev": 49
   },
   {
    "rank": 50,
