@@ -1,5 +1,5 @@
 {
- "updated": "2026年12月16日",
+ "updated": "2026年12月17日",
  "source": "Amazon.co.jp Kindleストア サジェスト",
  "requests": {
   "ok": 36,
@@ -30,339 +30,339 @@
   },
   {
    "rank": 4,
-   "kw": "薬屋のひとりごと",
-   "pos": 1,
-   "from": "く",
-   "prev": 4
-  },
-  {
-   "rank": 5,
    "kw": "ひがしの けいごkindle東野圭吾",
    "pos": 1,
    "from": "け",
    "prev": 5
   },
   {
-   "rank": 6,
+   "rank": 5,
    "kw": "コンビニ人間",
    "pos": 1,
    "from": "こ",
    "prev": 6
   },
   {
-   "rank": 7,
+   "rank": 6,
    "kw": "三体",
    "pos": 1,
    "from": "さ",
    "prev": 7
   },
   {
-   "rank": 8,
+   "rank": 7,
    "kw": "スラムダンク",
    "pos": 1,
    "from": "す",
    "prev": 8
   },
   {
-   "rank": 9,
+   "rank": 8,
    "kw": "瀬戸環奈 おなにー",
    "pos": 1,
    "from": "せ",
    "prev": 9
   },
   {
-   "rank": 10,
+   "rank": 9,
    "kw": "葬送のフリーレン",
    "pos": 1,
    "from": "そ",
    "prev": 10
   },
   {
-   "rank": 11,
+   "rank": 10,
    "kw": "辻村深月",
    "pos": 1,
    "from": "つ",
    "prev": 11
   },
   {
-   "rank": 12,
+   "rank": 11,
    "kw": "てらふぉーまーズ",
    "pos": 1,
    "from": "て",
    "prev": 12
   },
   {
-   "rank": 13,
+   "rank": 12,
    "kw": "東野圭吾",
    "pos": 1,
    "from": "と",
    "prev": 13
   },
   {
-   "rank": 14,
+   "rank": 13,
    "kw": "日本史",
    "pos": 1,
    "from": "に",
    "prev": 14
   },
   {
-   "rank": 15,
+   "rank": 14,
    "kw": "貫井徳郎",
    "pos": 1,
    "from": "ぬ",
    "prev": 15
   },
   {
-   "rank": 16,
+   "rank": 15,
    "kw": "猫",
    "pos": 1,
    "from": "ね",
    "prev": 16
   },
   {
-   "rank": 17,
-   "kw": "信長のシェフ",
+   "rank": 16,
+   "kw": "野いちごジュニア文庫",
    "pos": 1,
    "from": "の",
-   "prev": 17
+   "prev": null
+  },
+  {
+   "rank": 17,
+   "kw": "ハリーポッター",
+   "pos": 1,
+   "from": "は",
+   "prev": null
   },
   {
    "rank": 18,
-   "kw": "ハンターハンター",
-   "pos": 1,
-   "from": "は",
-   "prev": 18
-  },
-  {
-   "rank": 19,
    "kw": "東野東吾",
    "pos": 1,
    "from": "ひ",
    "prev": 19
   },
   {
-   "rank": 20,
+   "rank": 19,
    "kw": "変な家",
    "pos": 1,
    "from": "へ",
    "prev": 20
   },
   {
-   "rank": 21,
+   "rank": 20,
    "kw": "本好きの下剋上",
    "pos": 1,
    "from": "ほ",
    "prev": 21
   },
   {
-   "rank": 22,
+   "rank": 21,
    "kw": "漫画",
    "pos": 1,
    "from": "ま",
    "prev": 22
   },
   {
-   "rank": 23,
+   "rank": 22,
    "kw": "ミステリー",
    "pos": 1,
    "from": "み",
    "prev": 23
   },
   {
-   "rank": 24,
-   "kw": "メイドインアビス",
+   "rank": 23,
+   "kw": "メダリスト",
    "pos": 1,
    "from": "め",
-   "prev": 24
+   "prev": null
+  },
+  {
+   "rank": 24,
+   "kw": "森博嗣",
+   "pos": 1,
+   "from": "も",
+   "prev": null
   },
   {
    "rank": 25,
-   "kw": "諸星大二郎",
-   "pos": 1,
-   "from": "も",
-   "prev": 25
-  },
-  {
-   "rank": 26,
    "kw": "ヤングジャンプ",
    "pos": 1,
    "from": "や",
    "prev": 26
   },
   {
-   "rank": 27,
+   "rank": 26,
    "kw": "ゆゆ式",
    "pos": 1,
    "from": "ゆ",
    "prev": 27
   },
   {
-   "rank": 28,
+   "rank": 27,
    "kw": "ライトノベル",
    "pos": 1,
    "from": "ら",
    "prev": 28
   },
   {
-   "rank": 29,
+   "rank": 28,
    "kw": "るるぶ",
    "pos": 1,
    "from": "る",
    "prev": 29
   },
   {
-   "rank": 30,
+   "rank": 29,
    "kw": "レシピ",
    "pos": 1,
    "from": "れ",
    "prev": 30
   },
   {
-   "rank": 31,
-   "kw": "ロメリア戦記",
+   "rank": 30,
+   "kw": "論語",
    "pos": 1,
    "from": "ろ",
-   "prev": 31
+   "prev": null
   },
   {
-   "rank": 32,
+   "rank": 31,
    "kw": "ai",
    "pos": 1,
    "from": "a",
    "prev": 32
   },
   {
-   "rank": 33,
+   "rank": 32,
    "kw": "ブレイクブレイド",
    "pos": 1,
    "from": "b",
    "prev": 33
   },
   {
-   "rank": 34,
-   "kw": "地球の歩き方",
+   "rank": 33,
+   "kw": "ちいかわ",
    "pos": 1,
    "from": "c",
-   "prev": 34
+   "prev": null
   },
   {
-   "rank": 35,
+   "rank": 34,
    "kw": "ドラゴンボール",
    "pos": 1,
    "from": "d",
    "prev": 35
   },
   {
-   "rank": 36,
+   "rank": 35,
    "kw": "英語",
    "pos": 1,
    "from": "e",
    "prev": 36
   },
   {
-   "rank": 37,
+   "rank": 36,
    "kw": "グラビア",
    "pos": 1,
    "from": "g",
    "prev": 37
   },
   {
-   "rank": 38,
+   "rank": 37,
    "kw": "フランス書院",
    "pos": 1,
    "from": "h",
    "prev": 38
   },
   {
-   "rank": 39,
-   "kw": "池井戸潤",
+   "rank": 38,
+   "kw": "伊坂幸太郎",
    "pos": 1,
    "from": "i",
-   "prev": 39
+   "prev": null
+  },
+  {
+   "rank": 39,
+   "kw": "十二国記",
+   "pos": 1,
+   "from": "j",
+   "prev": null
   },
   {
    "rank": 40,
-   "kw": "地雷グリコ",
+   "kw": "薬屋のひとりごと",
    "pos": 1,
-   "from": "j",
-   "prev": 40
+   "from": "k",
+   "prev": 4
   },
   {
    "rank": 41,
-   "kw": "kindle",
-   "pos": 1,
-   "from": "k",
-   "prev": 41
-  },
-  {
-   "rank": 42,
    "kw": "ldk",
    "pos": 1,
    "from": "l",
    "prev": 42
   },
   {
-   "rank": 43,
+   "rank": 42,
    "kw": "無料",
    "pos": 1,
    "from": "m",
    "prev": 43
   },
   {
-   "rank": 44,
+   "rank": 43,
    "kw": "中山七里",
    "pos": 1,
    "from": "n",
    "prev": 44
   },
   {
-   "rank": 45,
+   "rank": 44,
    "kw": "お金",
    "pos": 1,
    "from": "o",
    "prev": 45
   },
   {
-   "rank": 46,
-   "kw": "prime reading 無料",
+   "rank": 45,
+   "kw": "プロジェクトヘイルメアリー",
    "pos": 1,
    "from": "p",
-   "prev": 46
+   "prev": null
+  },
+  {
+   "rank": 46,
+   "kw": "七沢みあ",
+   "pos": 1,
+   "from": "q",
+   "prev": null
   },
   {
    "rank": 47,
-   "kw": "qed",
+   "kw": "料理",
    "pos": 1,
-   "from": "q",
-   "prev": 47
+   "from": "r",
+   "prev": null
   },
   {
    "rank": 48,
-   "kw": "離乳食",
-   "pos": 1,
-   "from": "r",
-   "prev": 48
-  },
-  {
-   "rank": 49,
    "kw": "小説",
    "pos": 1,
    "from": "s",
    "prev": 49
   },
   {
-   "rank": 50,
+   "rank": 49,
    "kw": "タフ",
    "pos": 1,
    "from": "t",
    "prev": 50
+  },
+  {
+   "rank": 50,
+   "kw": "宇野千代",
+   "pos": 1,
+   "from": "u",
+   "prev": null
   }
  ],
  "items": [
   {
    "rank": 1,
    "kw": "更年期 ダイエット",
-   "score": 18,
+   "score": 17,
    "hits": 2,
    "seeds": [
     "更年期",
@@ -472,13 +472,13 @@
   },
   {
    "rank": 12,
-   "kw": "発達障害 愛着障害",
+   "kw": "発達障害 ai活用",
    "score": 10,
    "hits": 1,
    "seeds": [
     "発達障害 AI"
    ],
-   "prev": 12
+   "prev": null
   },
   {
    "rank": 13,
@@ -502,13 +502,13 @@
   },
   {
    "rank": 15,
-   "kw": "発達障害 思春期",
+   "kw": "発達障害 思春期からのライフスタイル",
    "score": 10,
    "hits": 1,
    "seeds": [
     "発達障害 思春期"
    ],
-   "prev": 15
+   "prev": null
   },
   {
    "rank": 16,
@@ -522,23 +522,23 @@
   },
   {
    "rank": 17,
-   "kw": "発達障害 女性 心理教育",
+   "kw": "発達障害 女性 本",
    "score": 10,
    "hits": 1,
    "seeds": [
     "発達障害 女性"
    ],
-   "prev": 17
+   "prev": null
   },
   {
    "rank": 18,
-   "kw": "更年期 漢方 本",
+   "kw": "更年期 漢方 血流",
    "score": 10,
    "hits": 1,
    "seeds": [
     "更年期 漢方"
    ],
-   "prev": 18
+   "prev": null
   },
   {
    "rank": 19,
@@ -552,43 +552,43 @@
   },
   {
    "rank": 20,
-   "kw": "発達障害グレーゾーンの子のための",
+   "kw": "発達障害グレーゾーンの小学生の育て方",
    "score": 10,
    "hits": 1,
    "seeds": [
     "発達障害 グレーゾーン"
    ],
-   "prev": 20
+   "prev": null
   },
   {
    "rank": 21,
-   "kw": "老後 一人",
+   "kw": "老後 一人暮らし",
    "score": 10,
    "hits": 1,
    "seeds": [
     "老後 一人"
    ],
-   "prev": 21
+   "prev": null
   },
   {
    "rank": 22,
-   "kw": "発達障害 仕事 本",
+   "kw": "発達障害 仕事見つけ方",
    "score": 10,
    "hits": 1,
    "seeds": [
     "発達障害 仕事"
    ],
-   "prev": 22
+   "prev": null
   },
   {
    "rank": 23,
-   "kw": "睡眠改善枕",
+   "kw": "睡眠改善薬iq",
    "score": 10,
    "hits": 1,
    "seeds": [
     "睡眠改善"
    ],
-   "prev": 23
+   "prev": null
   },
   {
    "rank": 24,
@@ -602,13 +602,13 @@
   },
   {
    "rank": 25,
-   "kw": "副業 ai 本",
+   "kw": "副業 ai",
    "score": 10,
    "hits": 1,
    "seeds": [
     "副業 AI"
    ],
-   "prev": 25
+   "prev": null
   },
   {
    "rank": 26,
@@ -622,13 +622,13 @@
   },
   {
    "rank": 27,
-   "kw": "自律神経 整える サプリ",
+   "kw": "自律神経 整える",
    "score": 10,
    "hits": 1,
    "seeds": [
     "自律神経 整える"
    ],
-   "prev": 27
+   "prev": null
   },
   {
    "rank": 28,
@@ -642,23 +642,23 @@
   },
   {
    "rank": 29,
-   "kw": "習慣 本 ベストセラー",
+   "kw": "習慣 本",
    "score": 10,
    "hits": 1,
    "seeds": [
     "習慣 本"
    ],
-   "prev": 29
+   "prev": null
   },
   {
    "rank": 30,
-   "kw": "腸活 本 鈴木",
+   "kw": "腸活 本 迷子",
    "score": 10,
    "hits": 1,
    "seeds": [
     "腸活 本"
    ],
-   "prev": 30
+   "prev": null
   },
   {
    "rank": 31,
@@ -732,13 +732,13 @@
   },
   {
    "rank": 38,
-   "kw": "更年期 高尾",
+   "kw": "更年期 マンガ",
    "score": 9,
    "hits": 1,
    "seeds": [
     "更年期"
    ],
-   "prev": 38
+   "prev": null
   },
   {
    "rank": 39,
@@ -752,13 +752,13 @@
   },
   {
    "rank": 40,
-   "kw": "ペット ケージ",
+   "kw": "ペットボトルホルダー",
    "score": 9,
    "hits": 1,
    "seeds": [
     "ペット"
    ],
-   "prev": 40
+   "prev": null
   },
   {
    "rank": 41,
@@ -802,6 +802,16 @@
   },
   {
    "rank": 45,
+   "kw": "更年期 高尾",
+   "score": 8,
+   "hits": 1,
+   "seeds": [
+    "更年期"
+   ],
+   "prev": 38
+  },
+  {
+   "rank": 46,
    "kw": "発達障害グレーゾーン",
    "score": 8,
    "hits": 1,
@@ -811,27 +821,27 @@
    "prev": 45
   },
   {
-   "rank": 46,
-   "kw": "ペット食器洗剤",
+   "rank": 47,
+   "kw": "ペットプレイ",
    "score": 8,
    "hits": 1,
    "seeds": [
     "ペット"
    ],
-   "prev": 46
+   "prev": null
   },
   {
-   "rank": 47,
-   "kw": "老後のお金",
+   "rank": 48,
+   "kw": "老後に備えて異世界で8万枚の金貨を貯めます",
    "score": 8,
    "hits": 1,
    "seeds": [
     "老後"
    ],
-   "prev": 47
+   "prev": null
   },
   {
-   "rank": 48,
+   "rank": 49,
    "kw": "投資で一番大切な20の教え",
    "score": 8,
    "hits": 1,
@@ -841,24 +851,14 @@
    "prev": 48
   },
   {
-   "rank": 49,
-   "kw": "fire tv",
+   "rank": 50,
+   "kw": "fire max11 ケース",
    "score": 7,
    "hits": 1,
    "seeds": [
     "FIRE"
    ],
-   "prev": 49
-  },
-  {
-   "rank": 50,
-   "kw": "睡眠 本",
-   "score": 7,
-   "hits": 1,
-   "seeds": [
-    "睡眠"
-   ],
-   "prev": 50
+   "prev": null
   }
  ]
 }
