@@ -1,5 +1,5 @@
 {
- "updated": "2026年12月22日",
+ "updated": "2026年12月23日",
  "source": "Amazon.co.jp Kindleストア サジェスト",
  "requests": {
   "ok": 36,
@@ -12,63 +12,63 @@
    "kw": "勝間和代",
    "pos": 1,
    "from": "か",
-   "prev": null
+   "prev": 1
   },
   {
    "rank": 2,
    "kw": "キングダム",
    "pos": 1,
    "from": "き",
-   "prev": 3
+   "prev": 2
   },
   {
    "rank": 3,
    "kw": "ひがしの けいごkindle東野圭吾",
    "pos": 1,
    "from": "け",
-   "prev": 4
+   "prev": 3
   },
   {
    "rank": 4,
    "kw": "コンビニ人間",
    "pos": 1,
    "from": "こ",
-   "prev": 5
+   "prev": 4
   },
   {
    "rank": 5,
    "kw": "三体",
    "pos": 1,
    "from": "さ",
-   "prev": 6
+   "prev": 5
   },
   {
    "rank": 6,
    "kw": "スラムダンク",
    "pos": 1,
    "from": "す",
-   "prev": 7
+   "prev": 6
   },
   {
    "rank": 7,
    "kw": "瀬戸環奈 おなにー",
    "pos": 1,
    "from": "せ",
-   "prev": 8
+   "prev": 7
   },
   {
    "rank": 8,
    "kw": "葬送のフリーレン",
    "pos": 1,
    "from": "そ",
-   "prev": 9
+   "prev": 8
   },
   {
    "rank": 9,
    "kw": "ちいかわ",
    "pos": 1,
    "from": "ち",
-   "prev": 33
+   "prev": 9
   },
   {
    "rank": 10,
@@ -82,7 +82,7 @@
    "kw": "哲学",
    "pos": 1,
    "from": "て",
-   "prev": null
+   "prev": 11
   },
   {
    "rank": 12,
@@ -110,7 +110,7 @@
    "kw": "ネドじゅん",
    "pos": 1,
    "from": "ね",
-   "prev": null
+   "prev": 15
   },
   {
    "rank": 16,
@@ -180,14 +180,14 @@
    "kw": "ゆるキャン",
    "pos": 1,
    "from": "ゆ",
-   "prev": null
+   "prev": 25
   },
   {
    "rank": 26,
    "kw": "米澤穂信",
    "pos": 1,
    "from": "よ",
-   "prev": null
+   "prev": 26
   },
   {
    "rank": 27,
@@ -222,21 +222,21 @@
    "kw": "朝井リョウ",
    "pos": 1,
    "from": "a",
-   "prev": 1
+   "prev": 31
   },
   {
    "rank": 32,
    "kw": "bl",
    "pos": 1,
    "from": "b",
-   "prev": null
+   "prev": 32
   },
   {
    "rank": 33,
    "kw": "choose civility",
    "pos": 1,
    "from": "c",
-   "prev": null
+   "prev": 33
   },
   {
    "rank": 34,
@@ -271,91 +271,91 @@
    "kw": "池井戸潤",
    "pos": 1,
    "from": "i",
-   "prev": null
+   "prev": 38
   },
   {
    "rank": 39,
    "kw": "薬屋のひとりごと",
    "pos": 1,
    "from": "k",
-   "prev": 40
+   "prev": 39
   },
   {
    "rank": 40,
    "kw": "ldk",
    "pos": 1,
    "from": "l",
-   "prev": 41
+   "prev": 40
   },
   {
    "rank": 41,
    "kw": "無料",
    "pos": 1,
    "from": "m",
-   "prev": 42
+   "prev": 41
   },
   {
    "rank": 42,
    "kw": "中山七里",
    "pos": 1,
    "from": "n",
-   "prev": 43
+   "prev": 42
   },
   {
    "rank": 43,
    "kw": "お金",
    "pos": 1,
    "from": "o",
-   "prev": 44
+   "prev": 43
   },
   {
    "rank": 44,
    "kw": "プロジェクトヘイルメアリー",
    "pos": 1,
    "from": "p",
-   "prev": 45
+   "prev": 44
   },
   {
    "rank": 45,
    "kw": "七沢みあ",
    "pos": 1,
    "from": "q",
-   "prev": 46
+   "prev": 45
   },
   {
    "rank": 46,
    "kw": "料理",
    "pos": 1,
    "from": "r",
-   "prev": 47
+   "prev": 46
   },
   {
    "rank": 47,
    "kw": "小説",
    "pos": 1,
    "from": "s",
-   "prev": 48
+   "prev": 47
   },
   {
    "rank": 48,
    "kw": "タフ",
    "pos": 1,
    "from": "t",
-   "prev": 49
+   "prev": 48
   },
   {
    "rank": 49,
    "kw": "占い",
    "pos": 1,
    "from": "u",
-   "prev": null
+   "prev": 49
   },
   {
    "rank": 50,
    "kw": "vivant",
    "pos": 1,
    "from": "v",
-   "prev": null
+   "prev": 50
   }
  ],
  "items": [
@@ -379,7 +379,7 @@
     "発達障害",
     "発達障害 グレーゾーン"
    ],
-   "prev": 46
+   "prev": 2
   },
   {
    "rank": 3,
@@ -389,7 +389,7 @@
    "seeds": [
     "Kindle 本"
    ],
-   "prev": 2
+   "prev": 3
   },
   {
    "rank": 4,
@@ -399,7 +399,7 @@
    "seeds": [
     "AI 副業"
    ],
-   "prev": 3
+   "prev": 4
   },
   {
    "rank": 5,
@@ -409,7 +409,7 @@
    "seeds": [
     "FIRE"
    ],
-   "prev": 4
+   "prev": 5
   },
   {
    "rank": 6,
@@ -419,7 +419,7 @@
    "seeds": [
     "睡眠"
    ],
-   "prev": 5
+   "prev": 6
   },
   {
    "rank": 7,
@@ -429,7 +429,7 @@
    "seeds": [
     "更年期"
    ],
-   "prev": 6
+   "prev": 7
   },
   {
    "rank": 8,
@@ -439,7 +439,7 @@
    "seeds": [
     "発達障害"
    ],
-   "prev": 7
+   "prev": 8
   },
   {
    "rank": 9,
@@ -449,7 +449,7 @@
    "seeds": [
     "ペット"
    ],
-   "prev": 8
+   "prev": 9
   },
   {
    "rank": 10,
@@ -459,7 +459,7 @@
    "seeds": [
     "老後"
    ],
-   "prev": 9
+   "prev": 10
   },
   {
    "rank": 11,
@@ -469,7 +469,7 @@
    "seeds": [
     "腸活"
    ],
-   "prev": 10
+   "prev": 11
   },
   {
    "rank": 12,
@@ -479,7 +479,7 @@
    "seeds": [
     "投資"
    ],
-   "prev": 11
+   "prev": 12
   },
   {
    "rank": 13,
@@ -489,7 +489,7 @@
    "seeds": [
     "発達障害 AI"
    ],
-   "prev": null
+   "prev": 13
   },
   {
    "rank": 14,
@@ -499,7 +499,7 @@
    "seeds": [
     "ペット 看取り"
    ],
-   "prev": 13
+   "prev": 14
   },
   {
    "rank": 15,
@@ -509,7 +509,7 @@
    "seeds": [
     "更年期 漫画"
    ],
-   "prev": 14
+   "prev": 15
   },
   {
    "rank": 16,
@@ -519,7 +519,7 @@
    "seeds": [
     "発達障害 思春期"
    ],
-   "prev": null
+   "prev": 16
   },
   {
    "rank": 17,
@@ -529,7 +529,7 @@
    "seeds": [
     "スマホ脳"
    ],
-   "prev": 16
+   "prev": 17
   },
   {
    "rank": 18,
@@ -539,7 +539,7 @@
    "seeds": [
     "発達障害 女性"
    ],
-   "prev": null
+   "prev": 18
   },
   {
    "rank": 19,
@@ -549,7 +549,7 @@
    "seeds": [
     "更年期 漢方"
    ],
-   "prev": null
+   "prev": 19
   },
   {
    "rank": 20,
@@ -559,7 +559,7 @@
    "seeds": [
     "発達障害 マンガ"
    ],
-   "prev": 19
+   "prev": 20
   },
   {
    "rank": 21,
@@ -569,7 +569,7 @@
    "seeds": [
     "老後 一人"
    ],
-   "prev": null
+   "prev": 21
   },
   {
    "rank": 22,
@@ -579,7 +579,7 @@
    "seeds": [
     "発達障害 仕事"
    ],
-   "prev": null
+   "prev": 22
   },
   {
    "rank": 23,
@@ -589,7 +589,7 @@
    "seeds": [
     "睡眠改善"
    ],
-   "prev": null
+   "prev": 23
   },
   {
    "rank": 24,
@@ -619,7 +619,7 @@
    "seeds": [
     "子育て 本"
    ],
-   "prev": null
+   "prev": 26
   },
   {
    "rank": 27,
@@ -629,7 +629,7 @@
    "seeds": [
     "自律神経 整える"
    ],
-   "prev": null
+   "prev": 27
   },
   {
    "rank": 28,
@@ -639,7 +639,7 @@
    "seeds": [
     "投資 初心者 本"
    ],
-   "prev": null
+   "prev": 28
   },
   {
    "rank": 29,
@@ -649,7 +649,7 @@
    "seeds": [
     "習慣 本"
    ],
-   "prev": null
+   "prev": 29
   },
   {
    "rank": 30,
@@ -659,7 +659,7 @@
    "seeds": [
     "腸活 本"
    ],
-   "prev": null
+   "prev": 30
   },
   {
    "rank": 31,
@@ -739,7 +739,7 @@
    "seeds": [
     "ペット"
    ],
-   "prev": 40
+   "prev": 38
   },
   {
    "rank": 39,
@@ -749,7 +749,7 @@
    "seeds": [
     "老後"
    ],
-   "prev": 41
+   "prev": 39
   },
   {
    "rank": 40,
@@ -759,7 +759,7 @@
    "seeds": [
     "投資"
    ],
-   "prev": 42
+   "prev": 40
   },
   {
    "rank": 41,
@@ -769,7 +769,7 @@
    "seeds": [
     "FIRE"
    ],
-   "prev": 43
+   "prev": 41
   },
   {
    "rank": 42,
@@ -779,7 +779,7 @@
    "seeds": [
     "睡眠"
    ],
-   "prev": 44
+   "prev": 42
   },
   {
    "rank": 43,
@@ -789,7 +789,7 @@
    "seeds": [
     "更年期"
    ],
-   "prev": 38
+   "prev": 43
   },
   {
    "rank": 44,
@@ -799,7 +799,7 @@
    "seeds": [
     "発達障害"
    ],
-   "prev": 39
+   "prev": 44
   },
   {
    "rank": 45,
@@ -809,7 +809,7 @@
    "seeds": [
     "ペット"
    ],
-   "prev": null
+   "prev": 45
   },
   {
    "rank": 46,
@@ -819,7 +819,7 @@
    "seeds": [
     "老後"
    ],
-   "prev": null
+   "prev": 46
   },
   {
    "rank": 47,
@@ -829,7 +829,7 @@
    "seeds": [
     "投資"
    ],
-   "prev": 49
+   "prev": 47
   },
   {
    "rank": 48,
@@ -839,7 +839,7 @@
    "seeds": [
     "FIRE"
    ],
-   "prev": null
+   "prev": 48
   },
   {
    "rank": 49,
@@ -849,7 +849,7 @@
    "seeds": [
     "睡眠"
    ],
-   "prev": null
+   "prev": 49
   },
   {
    "rank": 50,
@@ -859,7 +859,7 @@
    "seeds": [
     "更年期"
    ],
-   "prev": 45
+   "prev": 50
   }
  ]
 }
