@@ -1,5 +1,5 @@
 {
- "updated": "2026年12月31日",
+ "updated": "2027年01月01日",
  "source": "Amazon.co.jp Kindleストア サジェスト",
  "requests": {
   "ok": 36,
@@ -47,7 +47,7 @@
    "kw": "すーぱーのうらでやにすうふたり",
    "pos": 1,
    "from": "す",
-   "prev": null
+   "prev": 6
   },
   {
    "rank": 7,
@@ -82,7 +82,7 @@
    "kw": "哲学",
    "pos": 1,
    "from": "て",
-   "prev": null
+   "prev": 11
   },
   {
    "rank": 12,
@@ -313,7 +313,7 @@
    "kw": "qc検定",
    "pos": 1,
    "from": "q",
-   "prev": null
+   "prev": 44
   },
   {
    "rank": 45,
@@ -478,7 +478,7 @@
    "seeds": [
     "発達障害 AI"
    ],
-   "prev": null
+   "prev": 12
   },
   {
    "rank": 13,
@@ -528,7 +528,7 @@
    "seeds": [
     "更年期 漢方"
    ],
-   "prev": null
+   "prev": 17
   },
   {
    "rank": 18,
@@ -548,7 +548,7 @@
    "seeds": [
     "発達障害 グレーゾーン"
    ],
-   "prev": null
+   "prev": 19
   },
   {
    "rank": 20,
@@ -558,7 +558,7 @@
    "seeds": [
     "老後 一人"
    ],
-   "prev": null
+   "prev": 20
   },
   {
    "rank": 21,
@@ -568,7 +568,7 @@
    "seeds": [
     "発達障害 仕事"
    ],
-   "prev": null
+   "prev": 21
   },
   {
    "rank": 22,
@@ -578,7 +578,7 @@
    "seeds": [
     "睡眠改善"
    ],
-   "prev": null
+   "prev": 22
   },
   {
    "rank": 23,
@@ -608,7 +608,7 @@
    "seeds": [
     "子育て 本"
    ],
-   "prev": null
+   "prev": 25
   },
   {
    "rank": 26,
@@ -618,7 +618,7 @@
    "seeds": [
     "自律神経 整える"
    ],
-   "prev": null
+   "prev": 26
   },
   {
    "rank": 27,
@@ -628,7 +628,7 @@
    "seeds": [
     "投資 初心者 本"
    ],
-   "prev": null
+   "prev": 27
   },
   {
    "rank": 28,
@@ -768,7 +768,7 @@
    "seeds": [
     "Kindle 本"
    ],
-   "prev": null
+   "prev": 41
   },
   {
    "rank": 42,
@@ -778,7 +778,7 @@
    "seeds": [
     "FIRE"
    ],
-   "prev": 41
+   "prev": 42
   },
   {
    "rank": 43,
@@ -788,7 +788,7 @@
    "seeds": [
     "睡眠"
    ],
-   "prev": 42
+   "prev": 43
   },
   {
    "rank": 44,
@@ -798,7 +798,7 @@
    "seeds": [
     "発達障害"
    ],
-   "prev": 43
+   "prev": 44
   },
   {
    "rank": 45,
@@ -808,7 +808,7 @@
    "seeds": [
     "ペット"
    ],
-   "prev": 44
+   "prev": 45
   },
   {
    "rank": 46,
@@ -818,7 +818,7 @@
    "seeds": [
     "老後"
    ],
-   "prev": null
+   "prev": 46
   },
   {
    "rank": 47,
@@ -828,7 +828,7 @@
    "seeds": [
     "投資"
    ],
-   "prev": 46
+   "prev": 47
   },
   {
    "rank": 48,
@@ -838,7 +838,7 @@
    "seeds": [
     "FIRE"
    ],
-   "prev": 47
+   "prev": 48
   },
   {
    "rank": 49,
@@ -848,7 +848,7 @@
    "seeds": [
     "睡眠"
    ],
-   "prev": 48
+   "prev": 49
   },
   {
    "rank": 50,
@@ -858,7 +858,7 @@
    "seeds": [
     "更年期"
    ],
-   "prev": 49
+   "prev": 50
   }
  ]
 }
